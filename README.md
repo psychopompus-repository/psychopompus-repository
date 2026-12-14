@@ -8,7 +8,7 @@
 
 ---
 
-I'm building a mind that is **grown, not trained**: no pretrained weights, only fixed laws, so that everything it comes to know has to be built from what it lives through. Along the way I write about theory of mind, coherence, danger and self-organization, in English and Spanish, and every claim I can test, I test in code.
+I'm building a system that is **grown, not trained**: no pretrained weights, only fixed laws, so that everything it comes to know has to be built from what it lives through. Along the way I write about theory of mind, coherence, danger and self-organization, in English and Spanish, and every claim I can test, I test in code.
 
 **How I work**
 - **Predictions before code.** Every test is designed, and its predictions dated, before it runs.
