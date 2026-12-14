@@ -23,6 +23,7 @@ I'm building a mind that is **grown, not trained**: no pretrained weights, only 
 | [**danger-toy**](https://github.com/psychopompus-repository/danger-toy) | The toy test behind *Danger Without a Body*: danger as a context-dependent vector, learned from interactions, with no body |
 | [**virtualization-tests**](https://github.com/psychopompus-repository/virtualization-tests) | The tests behind *One Mechanism for Theory of Mind, Anthropomorphism and the Self* and *Recursive Theory of Mind* |
 | [**psychopompus-simulations**](https://github.com/psychopompus-repository/psychopompus-simulations) | The small simulations behind my essays on coherence, the hub inside the council, lineages and improvement without a single score |
+| [**operational-self-toys**](https://github.com/psychopompus-repository/operational-self-toys) | The toy scripts behind Section 10 of *Does Predictive Processing Dissolve the Hard Problem?* (an operational self as a hub), with their re-run output. Python, with numpy and scipy |
 | [**publication-tooling**](https://github.com/psychopompus-repository/publication-tooling) | The code that draws my figures, tables and covers |
 
 <sub>The code is written with Claude (Anthropic) from my formulations; the questions, design decisions and interpretation are mine. Code is MIT-licensed; the Psychopompus name and logo are not.</sub>
